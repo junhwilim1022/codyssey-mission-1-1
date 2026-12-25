@@ -1,101 +1,97 @@
-﻿# ?꾩???| ?덉?硫?& ?ы듃?대━??
+﻿# 임준휘 | 레쥬메 & 포트폴리오
 
-肄붾뵒?몄씠 AI ?ъ씤??蹂멸낵??誘몄뀡 1-1 ?ㅼ뒿 ?꾨줈?앺듃?낅땲?? 媛쒖씤 ?대젰怨??꾨줈?앺듃瑜??뚭컻?섎뒗 ?쒓뎅??諛섏쓳???뱀궗?댄듃瑜??쒖닔 HTML, CSS, JavaScript濡?援ъ꽦?덉뒿?덈떎.
+## 프로젝트 소개
 
-## 諛고룷 URL
+코디세이 AI 올인원 미션 1-1 프로젝트입니다.
 
-- GitHub ??μ냼: **諛고룷 ???ㅼ젣 二쇱냼瑜??낅젰?섏꽭??**
-- GitHub Pages: **諛고룷 ???ㅼ젣 二쇱냼瑜??낅젰?섏꽭??**
+외부 라이브러리 없이 순수 HTML, CSS, JavaScript를 활용하여 제작한 반응형 포트폴리오 웹사이트입니다.
 
-## 湲곗닠 諛?湲곕뒫
+## 배포 URL
 
-- HTML5: header, nav, main, section, article, footer, label怨?alt ?띿꽦
-- CSS3: CSS 蹂?? Flexbox, Grid(auto-fit/minmax), 紐⑤컮???쇱뒪?? 768px쨌1024px 釉뚮젅?댄겕?ъ씤??
-- JavaScript: DOM ?좏깮, ?대깽?? ES6+, 諛곗뿴 硫붿꽌?? fetch, async/await, try/catch
-- ?꾨쾭嫄?硫붾돱, 遺?쒕윭???듭빱 ?ㅽ겕濡? ?곷떒 ?대룞, ?ㅻ뜑 蹂?? ?ㅽ겕濡??좊땲硫붿씠??
-- ?ㅽ겕 紐⑤뱶 ???localStorage), ?쒖뒪???뚮쭏 媛먯?(蹂대꼫??
-- GitHub 怨듦컻 ??μ냼 API: 濡쒕뵫, ?깃났, ?ㅻ쪟, 鍮??곹깭, ?ъ떆?? ?몄뼱蹂??꾪꽣(蹂대꼫??
-- ?대쫫쨌?대찓?셋룸찓?쒖? ?낅젰 寃利?諛??깃났 硫붿떆吏(?ㅼ젣 ?대찓???꾩넚 ?놁쓬)
+- GitHub: https://github.com/junhwilim1022/codyssey-mission-1-1
+- GitHub Pages: https://junhwilim1022.github.io/codyssey-mission-1-1/
 
-## ?ㅽ뻾 諛⑸쾿
+## 사용 기술
 
-1. VS Code?먯꽌 ?꾨줈?앺듃 ?대뜑瑜??곕떎.
-2. Live Server ?뺤옣 ?꾨줈洹몃옩???ㅼ튂?쒕떎.
-3. index.html ?고겢由???Open with Live Server.
-4. Chrome?먯꽌 ?붾㈃???뺤씤?쒕떎. 蹂꾨룄???쒕쾭, npm, ?곗씠?곕쿋?댁뒪???꾩슂 ?녿떎.
+- HTML5: 시맨틱 마크업
+- CSS3: Flexbox, Grid, CSS 변수, 미디어 쿼리
+- JavaScript ES6+: DOM 조작, 이벤트 처리, 비동기 프로그래밍
+- GitHub REST API
+- LocalStorage
+- Intersection Observer API
 
-## ?대뜑 援ъ꽦
+## 주요 기능
 
-```text
-junhwi-portfolio/
-?쒋?? index.html
-?쒋?? css/style.css
-?쒋?? js/main.js
-?쒋?? images/Junhwi_Profile.png
-?쒋?? screenshots/
-?쒋?? README.md
-?쒋?? STUDY.md
-?붴?? TEST.md
-```
+- 모바일, 태블릿, 데스크톱 반응형 디자인
+- 햄버거 메뉴 및 부드러운 스크롤
+- 다크 모드 및 사용자 설정 유지
+- 스크롤에 따른 네비게이션 스타일 변경
+- 상단 이동 버튼 및 스크롤 애니메이션
+- GitHub 저장소 동적 렌더링
+- 로딩, 성공, 에러, 빈 데이터 상태 처리
+- API 재시도 버튼
+- 언어별 프로젝트 필터링
+- 문의 폼 유효성 검사
 
-## ?곹깭 愿由?
+## 실행 방법
 
-| ?대깽??| ?곹깭 蹂寃?| ?붾㈃ 媛깆떊 |
+1. GitHub 저장소를 Clone합니다.
+2. VS Code에서 프로젝트 폴더를 엽니다.
+3. Live Server 확장 프로그램을 설치합니다.
+4. index.html을 Open with Live Server로 실행합니다.
+
+## 폴더 구조
+
+    codyssey-mission-1-1/
+    ├── index.html
+    ├── css/style.css
+    ├── js/main.js
+    ├── images/Junhwi_Profile.png
+    ├── screenshots/
+    │   ├── desktop.png
+    │   ├── mobile.png
+    │   └── dark-mode.png
+    ├── README.md
+    ├── STUDY.md
+    └── TEST.md
+
+## 상태 관리
+
+| 이벤트 | 상태 변경 | 화면 업데이트 |
 | --- | --- | --- |
-| ?뚮쭏 踰꾪듉 ?대┃ | state.theme 蹂寃? localStorage ???| renderTheme()?쇰줈 data-theme 蹂寃?|
-| API ?몄텧 | state.projects.status 蹂寃?| renderProjects()?먯꽌 濡쒕뵫/?깃났/?ㅻ쪟/鍮?UI 異쒕젰 |
-| ???낅젰/?쒖텧 | state.form.errors, submitted 蹂寃?| renderField()濡??ㅻ쪟 ?쒖떆, 寃곌낵 臾멸뎄 媛깆떊 |
-| ?꾪꽣 ?대┃ | state.projects.language 蹂寃?| filter + map?쇰줈 移대뱶 ?щ젋?붾쭅 |
+| 테마 버튼 클릭 | 테마 상태 변경 | 다크 모드 전환 |
+| GitHub API 호출 | API 상태 변경 | 프로젝트 목록 렌더링 |
+| 문의 폼 입력 | 유효성 상태 변경 | 오류 메시지 표시 |
+| 필터 버튼 클릭 | 필터 상태 변경 | 프로젝트 목록 갱신 |
 
-## 援ы쁽 湲곗?
+## 구현 기준
 
-- ?ㅽ겕濡??곷떒 踰꾪듉: 300px ?댁긽
-- ?ㅻ뜑 ?ㅽ???蹂寃? 60px ?댁긽
-- Intersection Observer: threshold 0.2 (?꾩＜ 湲??뱀뀡? 蹂꾨룄 媛?쒖꽦 蹂댁셿)
-- 紐⑤컮?? 768px 誘몃쭔 / ?쒕툝由? 768px ?댁긽 / ?곗뒪?ы넲: 1024px ?댁긽
-- GitHub API: `https://api.github.com/users/junhwilim1022/repos?sort=updated&per_page=30`
-- ?몄쬆 ?놁씠 ?몄텧?섎ŉ 403/429 ???ㅻ쪟???ъ떆??UI濡?泥섎━?쒕떎. 怨듦컻 ??μ냼 理쒕? 30媛쒕? 理쒓렐 媛깆떊 ?쒖쑝濡??쒖떆?쒕떎.
+- 네비게이션 스타일 변경: 60px
+- 상단 이동 버튼 표시: 300px
+- Intersection Observer threshold: 0.2
+- 태블릿 브레이크포인트: 768px
+- 데스크톱 브레이크포인트: 1024px
+- GitHub API: 공개 저장소 최대 30개 조회
+- HTTP 403 및 429 오류 처리
 
-## ?ㅽ겕由곗꺑 (吏곸젒 珥ъ쁺 ??異붽?)
-
-?꾨옒 ?뚯씪紐낆쑝濡?screenshots ?대뜑???ㅼ젣 ?묐룞 ?붾㈃????ν븳 ?? 二쇱꽍???쒓굅?섎㈃ ?대?吏媛 ?쒖떆?⑸땲??
-
-<!--
-### ?곗뒪?ы넲
-![?곗뒪?ы넲 ?붾㈃](screenshots/desktop.png)
-### 紐⑤컮??
-![紐⑤컮???붾㈃](screenshots/mobile.png)
-### ?ㅽ겕 紐⑤뱶
-![?ㅽ겕 紐⑤뱶](screenshots/dark-mode.png)
-### 異붽? ?뚯뒪??(?좏깮)
-![?꾨쾭嫄?硫붾돱](screenshots/hamburger-menu.png)
-![??寃利?(screenshots/form-validation.png)
-![API ?깃났](screenshots/api-success.png)
-![API ?ㅻ쪟](screenshots/api-error.png)
--->
-
-## 諛고룷 諛⑸쾿
-
-GitHub?먯꽌 ??怨듦컻 ??μ냼 ?앹꽦 ???꾨줈?앺듃 ?뚯씪 ?낅줈??而ㅻ컠 ??Settings ??Pages ??Deploy from a branch ??main / (root) ?좏깮 ??Save. ?앹꽦??二쇱냼?먯꽌 湲곕뒫???ㅼ떆 ?뚯뒪?명븯怨???諛고룷 URL??媛깆떊?쒕떎.
-
-## ?쒖텧 ???뺤씤
-
-- 媛쒖씤 ?대젰, GitHub ?꾩씠?? 怨듦컻 媛?ν븳 ?뺣낫 諛??꾨줈???대?吏 寃??
-- ?꾨줈??SVG???꾩떆 ?대땲???대?吏濡? ?ㅼ젣 ?ъ쭊 ?ъ슜 ??images ?대뜑? alt ?섏젙
-- 肄붾뵒?몄씠??AI ?쒖슜 諛??쒖텧 洹쒖젙 ?뺤씤, 蹂몄씤??肄붾뱶???묐룞 ?먮━瑜??ㅻ챸?????덈룄濡??숈뒿
-- ?ㅼ젣 諛고룷 諛??ㅽ겕由곗꺑 異붽?, TEST.md???곕씪 寃利?
-
-???꾨줈?앺듃???숈뒿??珥덉븞?대ŉ, 吏곸젒 ?섏젙쨌寃利앺븳 ???쒖텧?⑸땲??
-
+문의 폼은 유효성 검사를 구현하며 실제 이메일을 전송하지 않습니다.
 
 ## 스크린샷
 
 ### 데스크톱
+
 ![데스크톱 화면](screenshots/desktop.png)
 
 ### 모바일
+
 ![모바일 화면](screenshots/mobile.png)
 
 ### 다크 모드
+
 ![다크 모드 화면](screenshots/dark-mode.png)
 
+## 제작자
+
+임준휘 (Junhwi Lim)
+
+CODYSSEY AI All-in-One Mission 1-1
