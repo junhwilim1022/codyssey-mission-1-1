@@ -31,7 +31,7 @@ junhwi-portfolio/
 ├── index.html
 ├── css/style.css
 ├── js/main.js
-├── images/profile.svg
+├── images/Junhwi_Profile.png
 ├── screenshots/
 ├── README.md
 ├── STUDY.md
