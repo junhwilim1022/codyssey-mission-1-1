@@ -1,4 +1,4 @@
-/* 1. CSS 변수: 여러 요소가 같은 색과 간격을 공유한다. */
+﻿/* 1. CSS 변수: 여러 요소가 같은 색과 간격을 공유한다. */
 :root {
   color-scheme: light;
   --bg: #f5f4ef; --surface: #fffefa; --text: #222e29; --muted: #53645c;
@@ -31,7 +31,7 @@ img { display: block; max-width: 100%; }
 .container { width: min(calc(100% - 36px), var(--max-width)); margin-inline: auto; }
 .skip-link { position: fixed; top: -100px; left: 15px; z-index: 99; padding: 10px; background: var(--surface); }
 .skip-link:focus { top: 10px; }
-/* 2. 모바일 퍼스트: 기본 스타일은 좁은 화면 기준. */
+/* 2. 모바일 퍼스트: 좁은 화면의 기본 스타일을 우선 적용하고 min-width로 확장한다. 공통 스타일을 재사용하고 불필요한 CSS 재정의 및 JavaScript 레이아웃 처리를 줄이기 위한 설계이다. */
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid transparent; transition: background .25s, box-shadow .25s; }
 .site-header.scrolled { background: var(--header); border-color: var(--line); box-shadow: var(--shadow); backdrop-filter: blur(12px); }
 .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
@@ -150,3 +150,4 @@ img { display: block; max-width: 100%; }
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
